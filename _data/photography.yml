@@ -1,3 +1,11 @@
+- id: uskudar-2019
+  src: /images/photography/uskudar-istanbul-2019.jpg
+  location: "Üsküdar, Istanbul"
+  year: 2019
+  width: 2400
+  height: 1384
+  alt: "People seated along the Üsküdar waterfront facing the Maiden's Tower at sunset"
+
 - id: atlanta-2025
   src: /images/photography/atlanta-georgia-2025.jpg
   location: "Atlanta, Georgia"
@@ -39,14 +47,6 @@
   width: 2400
   height: 912
   alt: "Kasımpaşa rooftops and stadium lights fading into morning haze"
-
-- id: uskudar-2019
-  src: /images/photography/uskudar-istanbul-2019.jpg
-  location: "Üsküdar, Istanbul"
-  year: 2019
-  width: 2400
-  height: 1384
-  alt: "People seated along the Üsküdar waterfront facing the Maiden's Tower at sunset"
 
 - id: paris-2018
   src: /images/photography/paris-france-2018.jpg

@@ -46,3 +46,27 @@ I have taught Corporate Finance at Georgia State University and served as a grad
   {% include research-venues.html coauthors=paper.coauthors presentations=paper.presentations %}
 </article>
 {% endfor %}
+
+## Teaching
+
+- **Corporate Finance (FI 3300)** · Instructor, Fall 2025 through Fall 2026
+- **AI and Machine Learning Applications in Finance (FI 8092)** · Graduate teaching assistant, Spring 2026
+
+[View teaching experience]({{ '/teaching/' | relative_url }})
+
+## Photography
+
+{% assign featured_photo = site.data.photography | first %}
+<figure class="homepage-photo">
+  <img
+    src="{{ featured_photo.src | relative_url }}"
+    width="{{ featured_photo.width }}"
+    height="{{ featured_photo.height }}"
+    alt="{{ featured_photo.alt | escape }}"
+    loading="lazy"
+    decoding="async"
+  >
+  <figcaption>{{ featured_photo.location | escape }} · <time datetime="{{ featured_photo.year }}">{{ featured_photo.year }}</time></figcaption>
+</figure>
+
+[View the photo gallery]({{ '/photography/' | relative_url }})
