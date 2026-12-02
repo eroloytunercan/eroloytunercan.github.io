@@ -351,11 +351,14 @@ textarea,
   max-width: 28rem;
   margin: 0 0 0.35rem;
   color: var(--profile-navy);
-  font-family: "Source Sans Pro", sans-serif;
+  font-family: "Bodoni Moda", Georgia, serif;
   font-size: clamp(1.15rem, 1.8vw, 1.3rem);
-  font-weight: 400;
+  font-weight: 500;
+  /* Use the serif's text proportions at this smaller size. */
+  font-optical-sizing: none;
+  font-variation-settings: "opsz" 12;
   line-height: 1.5;
-  text-wrap: pretty;
+  text-wrap: balance;
 }
 
 .photography-gallery {
