@@ -37,20 +37,30 @@ I have taught Corporate Finance at Georgia State University and served as a grad
 </div>
 
 ## Research
+{: .homepage-section-heading }
 
 {% assign papers = site.data.research.working_papers | concat: site.data.research.work_in_progress %}
 {% for paper in papers %}
 {% assign paper_anchor = paper.anchor | default: paper.id %}
-<article class="research-paper">
+<article class="research-paper research-paper--preview">
   <h3><a href="{{ '/research/' | relative_url }}#{{ paper_anchor }}">{{ paper.title | escape }}</a></h3>
   {% include research-venues.html coauthors=paper.coauthors presentations=paper.presentations %}
 </article>
 {% endfor %}
 
 ## Teaching
+{: .homepage-section-heading }
 
-- **Corporate Finance (FI 3300)** · Instructor, Fall 2025 through Fall 2026
-- **AI and Machine Learning Applications in Finance (FI 8092)** · Graduate teaching assistant, Spring 2026
+<ul class="homepage-teaching" role="list">
+  <li>
+    <strong>Corporate Finance (FI 3300)</strong>
+    <span>Instructor, Fall 2025 through Fall 2026</span>
+  </li>
+  <li>
+    <strong>AI and Machine Learning Applications in Finance (FI 8092)</strong>
+    <span>Graduate teaching assistant, Spring 2026</span>
+  </li>
+</ul>
 
 [View teaching experience]({{ '/teaching/' | relative_url }})
 

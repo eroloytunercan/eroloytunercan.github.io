@@ -1,17 +1,17 @@
 {% if include.coauthors or include.presentations %}
 <p class="research-paper__venues">
   {%- if include.coauthors -%}
-    (with {{ include.coauthors | escape }})
-    {%- if include.presentations -%}<br>{%- endif -%}
+    <span class="research-paper__coauthors">(with {{ include.coauthors | escape }})</span>
   {%- endif -%}
   {%- for presentation in include.presentations %}
-    <strong>{{ presentation.label | escape }}:</strong>
-    {% if presentation.url -%}
-      <a href="{{ presentation.url | escape }}">{{ presentation.venue | escape }}</a>
-    {%- else -%}
-      {{ presentation.venue | escape }}
-    {%- endif -%}
-    {%- unless forloop.last -%}<br>{%- endunless %}
+    <span class="research-paper__presentation">
+      <strong>{{ presentation.label | escape }}:</strong>
+      {% if presentation.url -%}
+        <a href="{{ presentation.url | escape }}">{{ presentation.venue | escape }}</a>
+      {%- else -%}
+        {{ presentation.venue | escape }}
+      {%- endif -%}
+    </span>
   {% endfor %}
 </p>
 {% endif %}
