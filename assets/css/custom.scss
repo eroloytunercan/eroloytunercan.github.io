@@ -193,7 +193,17 @@ textarea,
 
 .research-paper--preview .research-paper__presentation a {
   color: inherit;
-  text-underline-offset: 0.14em;
+  text-decoration: none;
+}
+
+.research-paper--preview .research-paper__presentation a:hover,
+.research-paper--preview .research-paper__presentation a:focus-visible,
+.research-paper--preview .research-paper__presentation .fa-link {
+  color: var(--profile-blue);
+}
+
+.research-paper--preview .research-paper__presentation .fa-link {
+  font-size: 0.8em;
 }
 
 .page__content .homepage-teaching {

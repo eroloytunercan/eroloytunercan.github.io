@@ -44,7 +44,7 @@ I have taught Corporate Finance at Georgia State University and served as a grad
 {% assign paper_anchor = paper.anchor | default: paper.id %}
 <article class="research-paper research-paper--preview">
   <h3><a href="{{ '/research/' | relative_url }}#{{ paper_anchor }}">{{ paper.title | escape }}</a></h3>
-  {% include research-venues.html coauthors=paper.coauthors presentations=paper.presentations %}
+  {% include research-venues.html coauthors=paper.coauthors presentations=paper.presentations show_link_icon=true %}
 </article>
 {% endfor %}
 

@@ -7,7 +7,10 @@
     <span class="research-paper__presentation">
       <strong>{{ presentation.label | escape }}:</strong>
       {% if presentation.url -%}
-        <a href="{{ presentation.url | escape }}">{{ presentation.venue | escape }}</a>
+        <a href="{{ presentation.url | escape }}">
+          {%- if include.show_link_icon -%}<i class="fa-solid fa-link" aria-hidden="true"></i>&nbsp;{%- endif -%}
+          {{ presentation.venue | escape -}}
+        </a>
       {%- else -%}
         {{ presentation.venue | escape }}
       {%- endif -%}
