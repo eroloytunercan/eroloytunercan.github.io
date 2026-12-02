@@ -37,6 +37,6 @@ I am a Ph.D. candidate in Finance at Georgia State University’s J. Mack Robins
 {% assign paper_anchor = paper.anchor | default: paper.id %}
 <article class="research-paper">
   <h3><a href="{{ '/research/' | relative_url }}#{{ paper_anchor }}">{{ paper.title | escape }}</a></h3>
-  {% include research-venues.html presentations=paper.presentations %}
+  {% include research-venues.html coauthors=paper.coauthors presentations=paper.presentations %}
 </article>
 {% endfor %}
