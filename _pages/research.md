@@ -8,15 +8,13 @@ author_profile: true
 ## Working paper
 
 <article class="research-paper" aria-labelledby="taking-stock-do-equity-based-managerial-incentives-drive-corporate-innovation">
-  <div class="research-paper__text">
-    <h3 id="taking-stock-do-equity-based-managerial-incentives-drive-corporate-innovation">Taking Stock: Do Equity-Based Managerial Incentives Drive Corporate Innovation?</h3>
-    <p class="research-paper__venues">
-      (with Mark Chen and Yaswanth Pothuru)<br>
-      <strong>Presented at:</strong> <a href="https://calendar.gsu.edu/event/finance-brown-bag-research-seminar-erol-ercan-phd-candidate-gsu">Georgia State University Finance Brown Bag Research Seminar</a> (2026)<br>
-      <strong>Scheduled for:</strong> 2027 AFA Annual Meeting (<a href="https://afajof.org/management/conference-session.php?e=57">Special Session on Papers Written with Generative AI Workflows</a>)
-    </p>
-    {% include taking-stock-paper.html %}
-  </div>
+  <h3 id="taking-stock-do-equity-based-managerial-incentives-drive-corporate-innovation">Taking Stock: Do Equity-Based Managerial Incentives Drive Corporate Innovation?</h3>
+  <p class="research-paper__venues">
+    (with Mark Chen and Yaswanth Pothuru)<br>
+    <strong>Presented at:</strong> <a href="https://calendar.gsu.edu/event/finance-brown-bag-research-seminar-erol-ercan-phd-candidate-gsu">Georgia State University Finance Brown Bag Research Seminar</a> (2026)<br>
+    <strong>Scheduled for:</strong> 2027 AFA Annual Meeting (<a href="https://afajof.org/management/conference-session.php?e=57">Special Session on Papers Written with Generative AI Workflows</a>)
+  </p>
+  {% include taking-stock-paper.html %}
 
   {% assign figure_url = '/images/taking-stock-main-discontinuity.png' | relative_url %}
   <figure class="paper-figure">
