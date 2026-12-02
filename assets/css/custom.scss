@@ -157,8 +157,8 @@ textarea,
 
 @media (min-width: 48em) {
   .research-paper__body {
-    grid-template-areas: "figure abstract";
-    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    grid-template-areas: "abstract figure";
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
   }
 }
 
