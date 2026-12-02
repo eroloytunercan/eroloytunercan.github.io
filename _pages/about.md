@@ -15,7 +15,7 @@ redirect_from:
 I am a Ph.D. candidate in Finance at Georgia State University’s J. Mack Robinson College of Business.
 {: .text-justify }
 
-My research interests include corporate finance, with a particular focus on corporate innovation, executive compensation, and the applications of artificial intelligence in finance. In my current research, I am particularly interested in how AI tools can help us answer open questions in corporate finance.
+In my current research, I am particularly interested in how AI tools can help us answer open questions in corporate finance.
 {: .text-justify }
 
 I have taught Corporate Finance at Georgia State University and served as a graduate teaching assistant for AI and Machine Learning Applications in Finance.
