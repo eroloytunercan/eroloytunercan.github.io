@@ -1,0 +1,21 @@
+{% assign entry = include.paper %}
+{% assign paper_anchor = entry.anchor | default: entry.id %}
+<article class="research-paper" aria-labelledby="{{ paper_anchor }}">
+  <h3 id="{{ paper_anchor }}">{{ entry.title | escape }}</h3>
+  {% include research-venues.html coauthors=entry.coauthors presentations=entry.presentations %}
+  <div class="research-paper__body{% if entry.figure %} research-paper__body--with-figure{% endif %}">
+    <section class="paper-abstract" aria-labelledby="{{ entry.id }}-abstract">
+      <h4 id="{{ entry.id }}-abstract">Abstract</h4>
+      <p>{{ entry.abstract | escape }}</p>
+    </section>
+    {% if entry.figure %}
+      {% assign figure_url = entry.figure.src | relative_url %}
+      <figure class="paper-figure">
+        <a href="{{ figure_url }}">
+          <img src="{{ figure_url }}" width="{{ entry.figure.width }}" height="{{ entry.figure.height }}" alt="{{ entry.figure.alt | escape }}">
+          <span>View full-size figure</span>
+        </a>
+      </figure>
+    {% endif %}
+  </div>
+</article>

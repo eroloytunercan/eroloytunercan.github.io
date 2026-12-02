@@ -1,0 +1,70 @@
+working_papers:
+  - id: taking-stock
+    anchor: taking-stock-do-equity-based-managerial-incentives-drive-corporate-innovation
+    title: "Taking Stock: Do Equity-Based Managerial Incentives Drive Corporate Innovation?"
+    coauthors: Mark Chen and Yaswanth Pothuru
+    presentations:
+      - label: Presented at
+        venue: Georgia State University Finance Brown Bag Research Seminar (2026)
+        url: https://calendar.gsu.edu/event/finance-brown-bag-research-seminar-erol-ercan-phd-candidate-gsu
+      - label: Scheduled for
+        venue: 2027 AFA Annual Meeting (Special Session on Papers Written with Generative AI Workflows)
+        url: https://afajof.org/management/conference-session.php?e=57
+    abstract: >-
+      We provide causal evidence on the effects of equity-based CEO incentive pay on corporate
+      innovation activity. To capture exogenous variation in equity-based pay, we exploit a
+      large sample of public-company relative performance share plans under which realized
+      equity payouts vary discontinuously around performance cutoffs. Using a regression
+      discontinuity research design, we find that CEO stock award payouts lead to significant
+      increases in a firm’s patenting activity. Moreover, these stock award payouts increase
+      the originality, quality, and value of a firm’s patents. We also document that
+      payout-induced increases in innovation activity are more pronounced in the presence of
+      managerial short-termism or restrictions on selling, hedging, or pledging of shares.
+      Overall, our findings show that equity-based pay for top management is an important
+      driver of corporate innovation.
+    figure:
+      src: /images/taking-stock-main-discontinuity.png
+      width: 1400
+      height: 1181
+      alt: Four regression discontinuity plots showing jumps at the performance cutoff in patent grants, patent applications, real economic value, and forward citations
+
+  - id: beyond-convexity
+    title: "Beyond Convexity: How Executive Option Moneyness Impacts Corporate Risk-Taking"
+    coauthors: Mark A. Chen and Yaswanth Pothuru
+    abstract: >-
+      Folklore holds that stock options encourage managerial risk-taking. We empirically show
+      that the reverse is often true: executive options, despite their convex payoffs, can
+      curb corporate risk-taking, especially when their moneyness rises. To address endogeneity
+      in executive option holdings, we employ two complementary identification strategies, one
+      that exploits exogenous variation in option moneyness arising from market and industry
+      return shocks and another that applies a regression discontinuity design to
+      shareholder-return vesting thresholds. We find that exogenous increases in option
+      portfolio moneyness or the number of vested in-the-money options lead to significant
+      decreases in stock return volatility. Furthermore, higher option moneyness causes
+      firms to reduce risk along multiple real dimensions, including leverage, cash-flow
+      volatility, diversifying acquisitions, geographic diversity, and product variety. Thus,
+      consistent with Ross (2004) and Carpenter (2000), our findings show that wealth and
+      translation effects often dominate convexity and transform options into risk-reducing
+      incentives.
+
+work_in_progress:
+  - id: insider-selling
+    anchor: the-value-of-insider-selling-trading-flexibility-managerial-incentive-design-and-innovation
+    title: "The Value of Insider Selling: Trading Flexibility, Corporate Innovation, and Incentive Design"
+    presentations:
+      - label: Scheduled for
+        venue: 2027 AFA Annual Meeting (PhD Student Poster Session)
+    abstract: >-
+      I study how restrictions on CEO stock sales affect corporate innovation and the design
+      of equity compensation. Following the 2022 amendments to Rule 10b5-1, firms whose CEOs
+      had relied more heavily on short-cooling-off sales experienced larger declines in the
+      timing advantage of their sales and in R&D intensity. Among firm-years with patent
+      applications, greater reliance was associated with a larger shift toward familiar
+      technologies. Both innovation responses were stronger at firms where CEOs historically
+      held more stock relative to annual compensation. At firms with greater prior reliance,
+      the volatility sensitivity of new option awards also rose more relative to the
+      stock-price sensitivity of total new equity awards. These findings suggest that the
+      ability to sell previously acquired shares matters for the incentives that CEOs face and
+      for the compensation contracts that boards subsequently write. I distinguish historical
+      trading behavior from pre-existing restrictions using insider-trading policies extracted
+      from SEC filings with a large language model.

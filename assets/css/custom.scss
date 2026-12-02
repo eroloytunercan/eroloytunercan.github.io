@@ -140,6 +140,7 @@ textarea,
 .research-paper > h3 {
   margin: 0 0 0.65rem;
   text-wrap: balance;
+  scroll-margin-top: 5rem;
 }
 
 .research-paper__venues {
@@ -147,16 +148,19 @@ textarea,
 }
 
 .research-paper__body {
+  margin-top: 1.15rem;
+}
+
+.research-paper__body--with-figure {
   display: grid;
   grid-template-areas: "abstract" "figure";
   grid-template-columns: minmax(0, 1fr);
   align-items: start;
   gap: clamp(1rem, 2.5vw, 1.75rem);
-  margin-top: 1.15rem;
 }
 
 @media (min-width: 48em) {
-  .research-paper__body {
+  .research-paper__body--with-figure {
     grid-template-areas: "abstract figure";
     grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
   }

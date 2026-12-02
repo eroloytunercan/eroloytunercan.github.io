@@ -30,10 +30,13 @@ I am a Ph.D. candidate in Finance at Georgia State University’s J. Mack Robins
   </div>
 </div>
 
-## Featured working paper
+## Research
 
-### Taking Stock: Do Equity-Based Managerial Incentives Drive Corporate Innovation?
-
-With Mark A. Chen and Yaswanth Pothuru
-
-{% include taking-stock-paper.html %}
+{% assign papers = site.data.research.working_papers | concat: site.data.research.work_in_progress %}
+{% for paper in papers %}
+{% assign paper_anchor = paper.anchor | default: paper.id %}
+<article class="research-paper">
+  <h3><a href="{{ '/research/' | relative_url }}#{{ paper_anchor }}">{{ paper.title | escape }}</a></h3>
+  {% include research-venues.html presentations=paper.presentations %}
+</article>
+{% endfor %}
