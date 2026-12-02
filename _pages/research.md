@@ -14,15 +14,17 @@ author_profile: true
     <strong>Presented at:</strong> <a href="https://calendar.gsu.edu/event/finance-brown-bag-research-seminar-erol-ercan-phd-candidate-gsu">Georgia State University Finance Brown Bag Research Seminar</a> (2026)<br>
     <strong>Scheduled for:</strong> 2027 AFA Annual Meeting (<a href="https://afajof.org/management/conference-session.php?e=57">Special Session on Papers Written with Generative AI Workflows</a>)
   </p>
-  {% include taking-stock-paper.html %}
+  <div class="research-paper__body">
+    {% include taking-stock-paper.html %}
 
-  {% assign figure_url = '/images/taking-stock-main-discontinuity.png' | relative_url %}
-  <figure class="paper-figure">
-    <a href="{{ figure_url }}">
-      <img src="{{ figure_url }}" width="1400" height="1181" alt="Four regression discontinuity plots showing jumps at the performance cutoff in patent grants, patent applications, real economic value, and forward citations">
-      <span>View full-size figure</span>
-    </a>
-  </figure>
+    {% assign figure_url = '/images/taking-stock-main-discontinuity.png' | relative_url %}
+    <figure class="paper-figure">
+      <a href="{{ figure_url }}">
+        <img src="{{ figure_url }}" width="1400" height="1181" alt="Four regression discontinuity plots showing jumps at the performance cutoff in patent grants, patent applications, real economic value, and forward citations">
+        <span>View full-size figure</span>
+      </a>
+    </figure>
+  </div>
 </article>
 
 ## Work in progress
