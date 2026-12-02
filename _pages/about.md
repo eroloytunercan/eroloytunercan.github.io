@@ -21,7 +21,7 @@ My research interests include corporate finance, with a particular focus on corp
 I have taught Corporate Finance at Georgia State University and served as a graduate teaching assistant for AI and Machine Learning Applications in Finance.
 {: .text-justify }
 
-[Curriculum Vitae (PDF)](/files/Erol_Oytun_Ercan_CV.pdf){: .btn .btn--primary }
+[Curriculum Vitae (PDF)]({{ '/files/Erol-Oytun-Ercan-CV.pdf' | relative_url }}){: .btn .btn--primary }
 
 ## Research Interests
 
