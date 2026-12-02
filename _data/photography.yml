@@ -75,24 +75,6 @@
   version: 2
   alt: "Small boats on Lake Laffrey beneath wooded slopes and snow-capped mountains"
 
-- id: bogazici-lawn-2016
-  src: /images/photography/bogazici-university-lawn-2016.jpg
-  location: "Boğaziçi University, Istanbul"
-  year: 2016
-  width: 1544
-  height: 1024
-  spread: bogazici-festival
-  alt: "Festival audience gathered on the lawn at Boğaziçi University"
-
-- id: bogazici-stage-2016
-  src: /images/photography/bogazici-university-stage-2016.jpg
-  location: "Boğaziçi University, Istanbul"
-  year: 2016
-  width: 1544
-  height: 1024
-  spread: bogazici-festival
-  alt: "An outdoor music performance at Boğaziçi University"
-
 - id: cukurardic-2015
   src: /images/photography/cukurardic-fethiye-2015.jpg
   location: "Çukurardıç, Fethiye"
