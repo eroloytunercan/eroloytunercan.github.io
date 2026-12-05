@@ -8,8 +8,11 @@ working_papers:
         venue: Georgia State University Finance Brown Bag Research Seminar (2026)
         url: https://calendar.gsu.edu/event/finance-brown-bag-research-seminar-erol-ercan-phd-candidate-gsu
       - label: Scheduled for
-        venue: 2027 AFA Annual Meeting (Special Session on Papers Written with Generative AI Workflows)
+        venue: 2027 AFA Annual Meeting
         url: https://afajof.org/management/conference-session.php?e=57
+      - label: Accepted for presentation at
+        venue: 2027 Midwest Finance Association Annual Meeting
+        url: https://www.midwestfinance.org/2027-annual-meeting
     abstract: >-
       We provide causal evidence on the effects of equity-based CEO incentive pay on corporate
       innovation activity. To capture exogenous variation in equity-based pay, we exploit a
