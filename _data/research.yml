@@ -25,11 +25,6 @@ working_papers:
       managerial short-termism or restrictions on selling, hedging, or pledging of shares.
       Overall, our findings show that equity-based pay for top management is an important
       driver of corporate innovation.
-    figure:
-      src: /images/taking-stock-main-discontinuity.png
-      width: 1400
-      height: 1181
-      alt: Four regression discontinuity plots showing jumps at the performance cutoff in patent grants, patent applications, real economic value, and forward citations
 
   - id: beyond-convexity
     title: "Beyond Convexity: How Executive Option Moneyness Impacts Corporate Risk-Taking"
